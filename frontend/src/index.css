@@ -1,67 +1,19 @@
-@import "tailwindcss";
-
-@theme {
-  --color-navy-50: #f0f4ff;
-  --color-navy-100: #e0e9ff;
-  --color-navy-200: #c7d7fe;
-  --color-navy-300: #a5b8fc;
-  --color-navy-400: #8192f8;
-  --color-navy-500: #6366f1;
-  --color-navy-600: #1e3a5f;
-  --color-navy-700: #1a3254;
-  --color-navy-800: #162a47;
-  --color-navy-900: #0f1e33;
-  --color-navy-950: #0a1628;
-
-  --color-teal-50: #f0fdfa;
-  --color-teal-100: #ccfbf1;
-  --color-teal-200: #99f6e4;
-  --color-teal-300: #5eead4;
-  --color-teal-400: #2dd4bf;
-  --color-teal-500: #14b8a6;
-  --color-teal-600: #0d9488;
-  --color-teal-700: #0f766e;
-  --color-teal-800: #115e59;
-  --color-teal-900: #134e4a;
-
-  --color-cream-50: #fdfcf7;
-  --color-cream-100: #faf8f0;
-  --color-cream-200: #f5f0e0;
-  --color-cream-300: #ede5c8;
-  --color-cream-400: #e2d5aa;
-
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 * {
   box-sizing: border-box;
 }
 
 body {
-  font-family: var(--font-sans);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
   background-color: #f8fafc;
   color: #1e293b;
   margin: 0;
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 6px;
-}
-::-webkit-scrollbar-track {
-  background: #f1f5f9;
-}
-::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 3px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
-}
-
-/* Smooth transitions */
-* {
-  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
-  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  transition-duration: 150ms;
-}
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
